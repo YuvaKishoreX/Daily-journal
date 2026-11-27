@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Daily Journal Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>My Daily Journal</h1>
+        <p>Write your thoughts and memories every day.</p>
+
+        <input type="text" id="title"
+               placeholder="Enter journal title">
+
+        <input type="date" id="date">
+
+        <textarea id="content"
+          placeholder="Write your journal entry..."></textarea>
+
+        <button onclick="saveEntry()">Save Entry</button>
+
+        <h2>Search Entries</h2>
+        <input type="text" id="search"
+          placeholder="Search by title or content"
+          oninput="displayEntries()">
+
+        <h2>My Journal Entries</h2>
+        <div id="entries"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
